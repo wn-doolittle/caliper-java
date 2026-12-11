@@ -92,6 +92,7 @@ public enum Action implements CaliperAction {
     UNMUTED("Unmuted"),
     UNPUBLISHED("Unpublished"),
     UNSUBSCRIBED("Unsubscribed"),
+    UPDATED("Updated"),
     USED("Used"),
     VIEWED("Viewed"),
     TAKE_LAUNCHED("TakeLaunched"),

@@ -29,7 +29,8 @@ import org.slf4j.LoggerFactory;
         Action.DELETED,
         Action.PUBLISHED,
         Action.SAVED,
-        Action.UNPUBLISHED
+        Action.UNPUBLISHED,
+        Action.UPDATED
 })
 public class ResourceManagementEvent extends Event {
 
