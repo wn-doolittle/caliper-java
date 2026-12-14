@@ -9,18 +9,18 @@ import org.junit.experimental.categories.Category;
 import static org.junit.Assert.assertEquals;
 
 @Category(org.imsglobal.caliper.UnitTest.class)
-public class ResourceManagementEventUpdatedTest {
+public class ResourceManagementEventMutableContentUpdatedTest {
 
     @Test
-    public void updatedActionIsSupportedAndRoundTripsAsJson() throws Exception {
+    public void mutableContentUpdatedActionIsSupportedAndRoundTripsAsJson() throws Exception {
         ObjectMapper mapper = new ObjectMapper();
 
-        assertEquals("\"Updated\"", mapper.writeValueAsString(Action.UPDATED));
-        assertEquals(Action.UPDATED, mapper.readValue("\"Updated\"", Action.class));
+        assertEquals("\"MutableContentUpdated\"", mapper.writeValueAsString(Action.MUTABLE_CONTENT_UPDATED));
+        assertEquals(Action.MUTABLE_CONTENT_UPDATED, mapper.readValue("\"MutableContentUpdated\"", Action.class));
         ResourceManagementEvent event = ResourceManagementEvent.builder()
-                .action(Action.UPDATED)
+                .action(Action.MUTABLE_CONTENT_UPDATED)
                 .object(CtkHierarchy.builder().id("urn:ctk:hierarchyId:course:edition:0#1").build())
                 .build();
-        assertEquals("Updated", mapper.valueToTree(event).get("action").asText());
+        assertEquals("MutableContentUpdated", mapper.valueToTree(event).get("action").asText());
     }
 }

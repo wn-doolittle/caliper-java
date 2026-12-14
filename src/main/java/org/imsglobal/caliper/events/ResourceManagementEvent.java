@@ -30,7 +30,7 @@ import org.slf4j.LoggerFactory;
         Action.PUBLISHED,
         Action.SAVED,
         Action.UNPUBLISHED,
-        Action.UPDATED
+        Action.MUTABLE_CONTENT_UPDATED
 })
 public class ResourceManagementEvent extends Event {
 
