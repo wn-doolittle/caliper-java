@@ -62,6 +62,7 @@ public enum Action implements CaliperAction {
     MARKED_AS_READ("MarkedAsRead"),
     MARKED_AS_UNREAD("MarkedAsUnread"),
     MODIFIED("Modified"),
+    MUTABLE_CONTENT_UPDATED("MutableContentUpdated"),
     MUTED("Muted"),
     NAVIGATED_TO("NavigatedTo"),
     NAVIGATED_AWAY_FROM("NavigatedAwayFrom"),
